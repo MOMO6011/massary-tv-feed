@@ -1,5 +1,32 @@
 [
   {
+    "title": "Learn Reactjs #42 - Filter Special Courses With Checkbox",
+    "channel": "Elzero Web School",
+    "excerpt": "Filter Special Courses With Checkbox\n\nLessons & Assignments: https://elzero.org/courses/reactjs\n\nText Course: https://elzero.org/text-courses/reactjs",
+    "date": "2026-11-29T21:42:58Z",
+    "link": "https://www.youtube.com/watch?v=x3yOW8o0f3U",
+    "thumbnail": "https://i.ytimg.com/vi/x3yOW8o0f3U/mqdefault.jpg",
+    "platform": "YouTube"
+  },
+  {
+    "title": "Learn Reactjs #41 - Filter Courses By Type And Price",
+    "channel": "Elzero Web School",
+    "excerpt": "Filter Courses By Type And Price\n\nLessons & Assignments: https://elzero.org/courses/reactjs\n\nText Course: https://elzero.org/text-courses/reactjs",
+    "date": "2026-11-29T18:18:44Z",
+    "link": "https://www.youtube.com/watch?v=_pCZM2kwuW0",
+    "thumbnail": "https://i.ytimg.com/vi/_pCZM2kwuW0/mqdefault.jpg",
+    "platform": "YouTube"
+  },
+  {
+    "title": "أحلى حاجة عجبتني في الغربة",
+    "channel": "Shorts - Clips دروس أونلاين",
+    "excerpt": "",
+    "date": "2026-11-29T18:00:15Z",
+    "link": "https://www.youtube.com/watch?v=aTHdo2TZbps",
+    "thumbnail": "https://i.ytimg.com/vi/aTHdo2TZbps/mqdefault.jpg",
+    "platform": "YouTube"
+  },
+  {
     "title": "كيف تتجاوز صدمة خيبة الأمل وتبدأ من جديد بهدوء؟",
     "channel": "WAKE UP",
     "excerpt": "ما عليك سوى الانضمام إلى عضوية هذه القناة للاستفادة من المزايا:\nhttps://www.youtube.com/channel/UC19LSQvi6ca8luKEWL0pdKw/join",
@@ -420,33 +447,6 @@
     "date": "2026-11-21T16:00:40Z",
     "link": "https://www.youtube.com/watch?v=C5mJgTjA7r4",
     "thumbnail": "https://i.ytimg.com/vi/C5mJgTjA7r4/mqdefault.jpg",
-    "platform": "YouTube"
-  },
-  {
-    "title": "كيف تغيِّر حياة الشهرة قيمنا؟ | بودكاست ممكن نتكلم",
-    "channel": "Mics مايكس",
-    "excerpt": "ما الذي يحدد قيمنا؟ وهل نعيش وفق ما نؤمن به فعلًا، أم نتأثر بما يفرضه المجتمع من حولنا؟\nفي هذه الحلقة من بودكاست «ممكن نتكلم» نناقش معنى القيم وكيف تت",
-    "date": "2026-11-21T13:41:17Z",
-    "link": "https://www.youtube.com/watch?v=v-nlx-dTwQ0",
-    "thumbnail": "https://i.ytimg.com/vi/v-nlx-dTwQ0/mqdefault.jpg",
-    "platform": "YouTube"
-  },
-  {
-    "title": "Learn Reactjs #18 - Spreading Props",
-    "channel": "Elzero Web School",
-    "excerpt": "Spreading Props\n\nLessons & Assignments: https://elzero.org/courses/reactjs\n\nText Course: https://elzero.org/text-courses/reactjs",
-    "date": "2026-11-21T12:00:21Z",
-    "link": "https://www.youtube.com/watch?v=G2AGx8zzX88",
-    "thumbnail": "https://i.ytimg.com/vi/G2AGx8zzX88/mqdefault.jpg",
-    "platform": "YouTube"
-  },
-  {
-    "title": "قفلت على نفسي أوضة وبنيت شركة بموظفين الذكاء الاصطناعي",
-    "channel": "Bahaa Henish",
-    "excerpt": "بنيت مكتب كامل لموظفين ذكاء اصطناعي (AI Agents) بـ Claude: HR بيعيّن الفريق، Trainer بيدربهم كل يوم، ومحاسب AI خلّص حسابات سنة كاملة في 3 ساعات بدل 3 ",
-    "date": "2026-11-21T11:13:04Z",
-    "link": "https://www.youtube.com/watch?v=X_vrw6JwrEQ",
-    "thumbnail": "https://i.ytimg.com/vi/X_vrw6JwrEQ/mqdefault.jpg",
     "platform": "YouTube"
   }
 ]
