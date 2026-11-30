@@ -1,5 +1,50 @@
 [
   {
+    "title": "Learn Reactjs #43 - Combine Course Filters",
+    "channel": "Elzero Web School",
+    "excerpt": "Combine Course Filters\n\nLessons & Assignments: https://elzero.org/courses/reactjs\n\nText Course: https://elzero.org/text-courses/reactjs",
+    "date": "2026-11-30T17:12:23Z",
+    "link": "https://www.youtube.com/watch?v=0l34u8su4MY",
+    "thumbnail": "https://i.ytimg.com/vi/0l34u8su4MY/mqdefault.jpg",
+    "platform": "YouTube"
+  },
+  {
+    "title": "٥ ساعات بدون فلاتر مع أبو إسماعيل",
+    "channel": "دروس أونلاين",
+    "excerpt": "👇 روابط تهمك هنا 👇\nخصم على كورس نوشن حصرياً من هنا:\nhttps://bit.ly/3v91Wc8\n\nكل الأدوات التي أستخدمها  لإنتاج هذه الفيديوهات🎥💡🎙🎤🎧💻 تجدها هنا: \nhttps://",
+    "date": "2026-11-30T16:30:30Z",
+    "link": "https://www.youtube.com/watch?v=gdnCor_b4eA",
+    "thumbnail": "https://i.ytimg.com/vi/gdnCor_b4eA/mqdefault.jpg",
+    "platform": "YouTube"
+  },
+  {
+    "title": "شقة العريس | بودكاست جناية",
+    "channel": "Mics مايكس",
+    "excerpt": "جثة عريس في شقته قبل الزفاف تفتح الباب أمام احتمالات كثيرة، لكن ورقة صغيرة تحمل رسمة غريبة تغيّر مسار التحقيق بالكامل، وتربط جريمة الحاضر باختفاء غريب",
+    "date": "2026-11-30T14:45:25Z",
+    "link": "https://www.youtube.com/watch?v=4LdBT5kr-k8",
+    "thumbnail": "https://i.ytimg.com/vi/4LdBT5kr-k8/mqdefault.jpg",
+    "platform": "YouTube"
+  },
+  {
+    "title": "رد قبل أن يُطرح السؤال!",
+    "channel": "Mics مايكس",
+    "excerpt": "كيف أمسك الأمير عبدالعزيز بن سلمان بزمام الحوار قبل أن يطرح مراسل رويترز سؤاله؟\n\n د. ماجد بن جعفر الغامدي @majed_jaafr في بودكاست مهارات",
+    "date": "2026-11-30T13:03:23Z",
+    "link": "https://www.youtube.com/watch?v=7HSi1XyP978",
+    "thumbnail": "https://i.ytimg.com/vi/7HSi1XyP978/mqdefault.jpg",
+    "platform": "YouTube"
+  },
+  {
+    "title": "المال والخلافات العائلية | د. عبدالمحسن المحرج  في بودكاست مسيان",
+    "channel": "Mics مايكس",
+    "excerpt": "قد يجتمع الإخوان على سفرة واحدة لسنوات، ثم يختلفون على مال تركه لهم والدهم. فكيف نحفظ حقوقنا المالية دون أن نخسر أقرب الناس إلينا؟\n\nنستضيف الدكتور عبد",
+    "date": "2026-11-30T12:01:39Z",
+    "link": "https://www.youtube.com/watch?v=dt6rtJ63fpI",
+    "thumbnail": "https://i.ytimg.com/vi/dt6rtJ63fpI/mqdefault.jpg",
+    "platform": "YouTube"
+  },
+  {
     "title": "Learn Reactjs #42 - Filter Special Courses With Checkbox",
     "channel": "Elzero Web School",
     "excerpt": "Filter Special Courses With Checkbox\n\nLessons & Assignments: https://elzero.org/courses/reactjs\n\nText Course: https://elzero.org/text-courses/reactjs",
@@ -402,51 +447,6 @@
     "date": "2026-11-22T11:50:00Z",
     "link": "https://www.youtube.com/watch?v=BtUzGNKAY_4",
     "thumbnail": "https://i.ytimg.com/vi/BtUzGNKAY_4/mqdefault.jpg",
-    "platform": "YouTube"
-  },
-  {
-    "title": "Learn Reactjs #20 - Conditional Rendering",
-    "channel": "Elzero Web School",
-    "excerpt": "Conditional Rendering\n\nLessons & Assignments: https://elzero.org/courses/reactjs\n\nText Course: https://elzero.org/text-courses/reactjs",
-    "date": "2026-11-21T20:30:25Z",
-    "link": "https://www.youtube.com/watch?v=yq4FctnSglI",
-    "thumbnail": "https://i.ytimg.com/vi/yq4FctnSglI/mqdefault.jpg",
-    "platform": "YouTube"
-  },
-  {
-    "title": "إزاي تتخطى الماضي الأليم؟",
-    "channel": "Shorts - Clips دروس أونلاين",
-    "excerpt": "",
-    "date": "2026-11-21T19:00:05Z",
-    "link": "https://www.youtube.com/watch?v=dCskWDpCcE8",
-    "thumbnail": "https://i.ytimg.com/vi/dCskWDpCcE8/mqdefault.jpg",
-    "platform": "YouTube"
-  },
-  {
-    "title": "عُلْبَةُ أُمِّي | ألفا علبة.. ولم تقل لها «شكراً»؟ | طلائع المعرفة",
-    "channel": "TaherART عالم طاهر آرت",
-    "excerpt": "\"عُلْبَةُ أُمِّي\"\nهند تخجل من علبة الطعام التي تُعدّها أمها كل صباح.. ألفا علبة ولم تقل لها مرة: شكراً. حتى جعلتها صديقتاها ترى العلبة بعين أخرى: برّ ",
-    "date": "2026-11-21T18:00:06Z",
-    "link": "https://www.youtube.com/watch?v=Es1CAW-6FH4",
-    "thumbnail": "https://i.ytimg.com/vi/Es1CAW-6FH4/mqdefault.jpg",
-    "platform": "YouTube"
-  },
-  {
-    "title": "كيف تتخلص من التأثر بكلام الآخرين وتتعلم فن التجاهل الذكي؟ | كلام يريح قلبك",
-    "channel": "WAKE UP",
-    "excerpt": "ما عليك سوى الانضمام إلى عضوية هذه القناة للاستفادة من المزايا:\nhttps://www.youtube.com/channel/UC19LSQvi6ca8luKEWL0pdKw/join",
-    "date": "2026-11-21T17:46:54Z",
-    "link": "https://www.youtube.com/watch?v=VlkkYMYZ3Lo",
-    "thumbnail": "https://i.ytimg.com/vi/VlkkYMYZ3Lo/mqdefault.jpg",
-    "platform": "YouTube"
-  },
-  {
-    "title": "Learn Reactjs #19 - The Children Prop",
-    "channel": "Elzero Web School",
-    "excerpt": "The Children Prop\n\nLessons & Assignments: https://elzero.org/courses/reactjs\n\nText Course: https://elzero.org/text-courses/reactjs",
-    "date": "2026-11-21T16:00:40Z",
-    "link": "https://www.youtube.com/watch?v=C5mJgTjA7r4",
-    "thumbnail": "https://i.ytimg.com/vi/C5mJgTjA7r4/mqdefault.jpg",
     "platform": "YouTube"
   }
 ]
