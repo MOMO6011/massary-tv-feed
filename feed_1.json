@@ -1,5 +1,41 @@
 [
   {
+    "title": "Learn Reactjs #50 - Highlight Active Navigation Link",
+    "channel": "Elzero Web School",
+    "excerpt": "Highlight Active Navigation Link\n\nLessons & Assignments: https://elzero.org/courses/reactjs\n\nText Course: https://elzero.org/text-courses/reactjs",
+    "date": "2026-12-03T21:20:22Z",
+    "link": "https://www.youtube.com/watch?v=RmGCcUrJ8rg",
+    "thumbnail": "https://i.ytimg.com/vi/RmGCcUrJ8rg/mqdefault.jpg",
+    "platform": "YouTube"
+  },
+  {
+    "title": "Learn Reactjs #49 - Organize Page And Component Styles",
+    "channel": "Elzero Web School",
+    "excerpt": "Organize Page And Component Styles\n\nLessons & Assignments: https://elzero.org/courses/reactjs\n\nText Course: https://elzero.org/text-courses/reactjs",
+    "date": "2026-12-03T20:28:42Z",
+    "link": "https://www.youtube.com/watch?v=3abM1h0LgsA",
+    "thumbnail": "https://i.ytimg.com/vi/3abM1h0LgsA/mqdefault.jpg",
+    "platform": "YouTube"
+  },
+  {
+    "title": "Learn Reactjs #48 - Move Courses To Courses Page",
+    "channel": "Elzero Web School",
+    "excerpt": "Move Courses To Courses Page\n\nLessons & Assignments: https://elzero.org/courses/reactjs\n\nText Course: https://elzero.org/text-courses/reactjs",
+    "date": "2026-12-03T17:38:33Z",
+    "link": "https://www.youtube.com/watch?v=UvZI8V4CYQU",
+    "thumbnail": "https://i.ytimg.com/vi/UvZI8V4CYQU/mqdefault.jpg",
+    "platform": "YouTube"
+  },
+  {
+    "title": "وداعاً للتشتت.. كل أدوات الذكاء الاصطناعي في مكان واحد!",
+    "channel": "Waleed - وليد",
+    "excerpt": "لينك youmind:\nhttps://youmind.com/download/open/invite/7DBA9J\n\n\nإنْ رأَيْتَ مني خيراً فادعُ لوالِديَّ، وإنْ رأَيْتَ مني الزلل فادعٌ لي بالصلاح والثبات",
+    "date": "2026-12-03T15:00:11Z",
+    "link": "https://www.youtube.com/watch?v=12VKj4Zh6Nk",
+    "thumbnail": "https://i.ytimg.com/vi/12VKj4Zh6Nk/mqdefault.jpg",
+    "platform": "YouTube"
+  },
+  {
     "title": "عملت إيه في 2026",
     "channel": "Kareem Esmail",
     "excerpt": "",
@@ -411,42 +447,6 @@
     "date": "2026-11-25T12:00:13Z",
     "link": "https://www.youtube.com/watch?v=LdPexWSkSq0",
     "thumbnail": "https://i.ytimg.com/vi/LdPexWSkSq0/mqdefault.jpg",
-    "platform": "YouTube"
-  },
-  {
-    "title": "«المستثمرين في القطاع كانوا يضحكون علي»",
-    "channel": "Mics مايكس",
-    "excerpt": "من مدرسة تضم آلاف طلاب إلى أكبر شركة تعليمية في المملكة!\n\nعثمان القصبي عضو مجلس إدارة عطاء التعليمية يتحدّث عن استراتيجية التوسع التي حقَّقت هذه النقل",
-    "date": "2026-11-25T11:00:16Z",
-    "link": "https://www.youtube.com/watch?v=d4MjRE-S5ms",
-    "thumbnail": "https://i.ytimg.com/vi/d4MjRE-S5ms/mqdefault.jpg",
-    "platform": "YouTube"
-  },
-  {
-    "title": "حرب البقالات | بودكاست لو حسبناها",
-    "channel": "Mics مايكس",
-    "excerpt": "متاجر جديدة تبيع بأسعار أقل، ومنافسة بدأت تغيّر سوق البقالات في السعودية. لكن كيف تقدر هالمتاجر توفّر أسعار أرخص من غيرها؟\nفي هذه الحلقة من بودكاست «ل",
-    "date": "2026-11-25T04:00:23Z",
-    "link": "https://www.youtube.com/watch?v=pWlV7aG13uw",
-    "thumbnail": "https://i.ytimg.com/vi/pWlV7aG13uw/mqdefault.jpg",
-    "platform": "YouTube"
-  },
-  {
-    "title": "Learn Reactjs #27 - Handling Empty Lists",
-    "channel": "Elzero Web School",
-    "excerpt": "Handling Empty Lists\n\nLessons & Assignments: https://elzero.org/courses/reactjs\n\nText Course: https://elzero.org/text-courses/reactjs",
-    "date": "2026-11-24T21:05:57Z",
-    "link": "https://www.youtube.com/watch?v=RPUt1jhXrm4",
-    "thumbnail": "https://i.ytimg.com/vi/RPUt1jhXrm4/mqdefault.jpg",
-    "platform": "YouTube"
-  },
-  {
-    "title": "Learn Reactjs #26 - Filtering Courses",
-    "channel": "Elzero Web School",
-    "excerpt": "Filtering Courses\n\nLessons & Assignments: https://elzero.org/courses/reactjs\n\nText Course: https://elzero.org/text-courses/reactjs",
-    "date": "2026-11-24T16:55:07Z",
-    "link": "https://www.youtube.com/watch?v=f6juP1NV23I",
-    "thumbnail": "https://i.ytimg.com/vi/f6juP1NV23I/mqdefault.jpg",
     "platform": "YouTube"
   }
 ]
