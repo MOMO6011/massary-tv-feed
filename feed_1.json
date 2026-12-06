@@ -1,5 +1,23 @@
 [
   {
+    "title": "مقارنة بين البقالات",
+    "channel": "Mics مايكس",
+    "excerpt": "لو لقيت نفس الأغراض أرخص بـ15%، تغيّر السوبرماركت اللي متعود عليه؟",
+    "date": "2026-12-06T11:42:09Z",
+    "link": "https://www.youtube.com/watch?v=VfmpIr7jEI0",
+    "thumbnail": "https://i.ytimg.com/vi/VfmpIr7jEI0/mqdefault.jpg",
+    "platform": "YouTube"
+  },
+  {
+    "title": "كل شيئ تعلمته في سنة كاملة في فيديو واحد",
+    "channel": "EB85",
+    "excerpt": "ملخص عام 2026\nفي هذا الفيديو، جمعت لك أهم الأفكار والدروس العملية من فيديوهات السنة في مكان واحد، ليكون دليلك العملي لبناء التركيز، التخلص من التشتت، ",
+    "date": "2026-12-06T10:15:11Z",
+    "link": "https://www.youtube.com/watch?v=Z9Gr2mU_q9w",
+    "thumbnail": "https://i.ytimg.com/vi/Z9Gr2mU_q9w/mqdefault.jpg",
+    "platform": "YouTube"
+  },
+  {
     "title": "جَمْرَةُ هَادِي | إيماني انطفأ بعد رمضان.. فهل أنا منافق؟ | طلائع المعرفة",
     "channel": "TaherART عالم طاهر آرت",
     "excerpt": "\"جَمْرَةُ هَادِي\"\nفي رمضان كان قلب هادي حاضراً في كل صلاة.. واليوم يشعر أن إيمانه انطفأ، حتى ظنّ أنه منافق. ليلة شتوية في البر، وجمرة تحت الرماد، وقصة",
@@ -429,24 +447,6 @@
     "date": "2026-11-26T20:48:27Z",
     "link": "https://www.youtube.com/watch?v=TtC0m3eL7GY",
     "thumbnail": "https://i.ytimg.com/vi/TtC0m3eL7GY/mqdefault.jpg",
-    "platform": "YouTube"
-  },
-  {
-    "title": "Learn Reactjs #33 - What Is State ?",
-    "channel": "Elzero Web School",
-    "excerpt": "What Is State\n\nLessons & Assignments: https://elzero.org/courses/reactjs\n\nText Course: https://elzero.org/text-courses/reactjs",
-    "date": "2026-11-26T18:58:38Z",
-    "link": "https://www.youtube.com/watch?v=ywmqJ5QZ5N4",
-    "thumbnail": "https://i.ytimg.com/vi/ywmqJ5QZ5N4/mqdefault.jpg",
-    "platform": "YouTube"
-  },
-  {
-    "title": "Learn Reactjs #32 - Event Propagation",
-    "channel": "Elzero Web School",
-    "excerpt": "Event Propagation\n\nLessons & Assignments: https://elzero.org/courses/reactjs\n\nText Course: https://elzero.org/text-courses/reactjs",
-    "date": "2026-11-26T15:27:23Z",
-    "link": "https://www.youtube.com/watch?v=DLN7diHRud0",
-    "thumbnail": "https://i.ytimg.com/vi/DLN7diHRud0/mqdefault.jpg",
     "platform": "YouTube"
   }
 ]
