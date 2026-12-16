@@ -1,5 +1,68 @@
 [
   {
+    "title": "Learn Reactjs #70 - Handle Logout and Empty State Data",
+    "channel": "Elzero Web School",
+    "excerpt": "Handle Logout and Empty State Data\n\nLessons & Assignments: https://elzero.org/courses/reactjs\n\nText Course: https://elzero.org/text-courses/reactjs",
+    "date": "2026-12-16T18:13:28Z",
+    "link": "https://www.youtube.com/watch?v=lrYC0kTVWxo",
+    "thumbnail": "https://i.ytimg.com/vi/lrYC0kTVWxo/mqdefault.jpg",
+    "platform": "YouTube"
+  },
+  {
+    "title": "ازاي تطور الكتابة من غير ما ترجع ل ChatGPT! 😎",
+    "channel": "Omar Abdelrahim",
+    "excerpt": "لتفاصيل كورس  إنجلش للمبرمجين وخصم خاص للمتابعين لحد 50%\nhttps://bit.ly/3Vp9uuk\n\nلتفاصيل كورس المحادثة مع gateway:\nhttps://www.facebook.com/gateway.en",
+    "date": "2026-12-16T17:30:25Z",
+    "link": "https://www.youtube.com/watch?v=uuI-7suiMto",
+    "thumbnail": "https://i.ytimg.com/vi/uuI-7suiMto/mqdefault.jpg",
+    "platform": "YouTube"
+  },
+  {
+    "title": "الشهادة دليل على الخبرة والمهارة #shorts",
+    "channel": "Shorts - Clips دروس أونلاين",
+    "excerpt": "الشهادة دليل على الخبرة والمهارة\n\nالفيديو كامل: https://www.youtube.com/watch?v=bJMC8TsNdE0",
+    "date": "2026-12-16T17:02:12Z",
+    "link": "https://www.youtube.com/watch?v=WNhTeaAZlVk",
+    "thumbnail": "https://i.ytimg.com/vi/WNhTeaAZlVk/mqdefault.jpg",
+    "platform": "YouTube"
+  },
+  {
+    "title": "لا تضيع حياتك بالتمنّي ✨ | لا تفوّت سماع هذا البودكاست",
+    "channel": "WAKE UP",
+    "excerpt": "ما عليك سوى الانضمام إلى عضوية هذه القناة للاستفادة من المزايا:\nhttps://www.youtube.com/channel/UC19LSQvi6ca8luKEWL0pdKw/join",
+    "date": "2026-12-16T16:46:08Z",
+    "link": "https://www.youtube.com/watch?v=AGXJ_ccIA74",
+    "thumbnail": "https://i.ytimg.com/vi/AGXJ_ccIA74/mqdefault.jpg",
+    "platform": "YouTube"
+  },
+  {
+    "title": "Learn Reactjs #69 - Persist Login After Refresh",
+    "channel": "Elzero Web School",
+    "excerpt": "Persist Login After Refresh\n\nLessons & Assignments: https://elzero.org/courses/reactjs\n\nText Course: https://elzero.org/text-courses/reactjs",
+    "date": "2026-12-16T15:24:58Z",
+    "link": "https://www.youtube.com/watch?v=H_RE2oIgL-M",
+    "thumbnail": "https://i.ytimg.com/vi/H_RE2oIgL-M/mqdefault.jpg",
+    "platform": "YouTube"
+  },
+  {
+    "title": "ما وراء كواليس الفيب",
+    "channel": "محمد غنايم",
+    "excerpt": "نفَس واحد من الفيب (السيجارة الإلكترونية): ماذا يفعل في حلقك ورئتك ودماغك وقلبك؟ نمشي معه بالتصوير البطيء، ثانية بثانية. في هذه الحلقة: لماذا لا تسعل ",
+    "date": "2026-12-16T14:19:14Z",
+    "link": "https://www.youtube.com/watch?v=Qh6_OxN3WDg",
+    "thumbnail": "https://i.ytimg.com/vi/Qh6_OxN3WDg/mqdefault.jpg",
+    "platform": "YouTube"
+  },
+  {
+    "title": "للأذكياء أنظمة وللأغبياء أهداف | بودكاست دروس مع أحمد سالم",
+    "channel": "Shorts - Clips دروس أونلاين",
+    "excerpt": "حدد هدف وبعدين انسى الهدف يعني ايه حدد هدف وبعدين انسى الهدف\n\nبودكاست دروس مع أحمد سالم\nالحلقة كاملة: https://www.youtube.com/watch?v=HETbHdyRNlk&t=37",
+    "date": "2026-12-16T14:01:19Z",
+    "link": "https://www.youtube.com/watch?v=czarq1Z2ur0",
+    "thumbnail": "https://i.ytimg.com/vi/czarq1Z2ur0/mqdefault.jpg",
+    "platform": "YouTube"
+  },
+  {
     "title": "كيف تربّي جيل ألفا؟ | بودكاست استشارة مع سارة",
     "channel": "Mics مايكس",
     "excerpt": "في موسم جديد من بودكاست استشارة مع سارة، نقترب أكثر من تحديات التربية وأسئلة الأهل في عالم يتغيّر باستمرار.\n\nيكبر جيل ألفا في عالم مختلف عن عالمنا، بف",
@@ -384,69 +447,6 @@
     "date": "2026-12-09T18:30:05Z",
     "link": "https://www.youtube.com/watch?v=mK-Buw0ldYc",
     "thumbnail": "https://i.ytimg.com/vi/mK-Buw0ldYc/mqdefault.jpg",
-    "platform": "YouTube"
-  },
-  {
-    "title": "متى تتحوّل الجرأة الصحفية إلى استفزاز؟ | بودكاست مهارات",
-    "channel": "Mics مايكس",
-    "excerpt": "في هذا المقطع من حلقة «فخ الاستفزاز» من بودكاست مهارات، تتحدث الإعلامية مي بن خضراء عن الفرق بين السؤال الجريء والاستفزاز الصحفي. وتروي من تجربتها موا",
-    "date": "2026-12-09T15:00:11Z",
-    "link": "https://www.youtube.com/watch?v=5ekCG1xxRVc",
-    "thumbnail": "https://i.ytimg.com/vi/5ekCG1xxRVc/mqdefault.jpg",
-    "platform": "YouTube"
-  },
-  {
-    "title": "المدارس الحكومية تنافس الأهلية",
-    "channel": "Mics مايكس",
-    "excerpt": "هل ممكن يتلاشى الفرق بين المدارس الحكومية والأهليه؟\n\nعثمان القصبي عضو مجلس إدارة شركة عطاء التعليمية يتحدث عن المنافسة بين التعليم العام والخاص\nفي أحد",
-    "date": "2026-12-09T12:55:05Z",
-    "link": "https://www.youtube.com/watch?v=Olumz-9oskk",
-    "thumbnail": "https://i.ytimg.com/vi/Olumz-9oskk/mqdefault.jpg",
-    "platform": "YouTube"
-  },
-  {
-    "title": "سوريا أكثر رحلة حققت مشاهدات",
-    "channel": "ثمانية",
-    "excerpt": "وصلت المشاهدات 33 مليون بعد تحرير سوريا! 🤳",
-    "date": "2026-12-09T12:00:47Z",
-    "link": "https://www.youtube.com/watch?v=a3l13LLBV-o",
-    "thumbnail": "https://i.ytimg.com/vi/a3l13LLBV-o/mqdefault.jpg",
-    "platform": "YouTube"
-  },
-  {
-    "title": "سوق الأسهم للمبتدئين | بودكاست لو حسبناها",
-    "channel": "Mics مايكس",
-    "excerpt": "من وين تجي المليارات في سوق الأسهم، وليش ترتفع أسهم بعض الشركات وتنخفض أسهم أخرى؟\nفي هذه الحلقة من بودكاست «لو حسبناها»، يناقش محمد آل جابر وهادي فقيه",
-    "date": "2026-12-09T02:00:32Z",
-    "link": "https://www.youtube.com/watch?v=fu-ZdopgyWc",
-    "thumbnail": "https://i.ytimg.com/vi/fu-ZdopgyWc/mqdefault.jpg",
-    "platform": "YouTube"
-  },
-  {
-    "title": "كيف تؤثر المدينة على علاقات الناس؟",
-    "channel": "Mics مايكس",
-    "excerpt": "العلاقات تحتاج إلى الاستقرار، لكن طبيعة الحياة في مدننا تغيّرت!\n\nمع د. عبدالرحمن الصايل، المتخصص في التخطيط الحضري وأنسنة المدن وتسويقها\nفي أحدث حلقات",
-    "date": "2026-12-08T16:00:02Z",
-    "link": "https://www.youtube.com/watch?v=OkQtP_pdhn4",
-    "thumbnail": "https://i.ytimg.com/vi/OkQtP_pdhn4/mqdefault.jpg",
-    "platform": "YouTube"
-  },
-  {
-    "title": "ليه لما تنسى الباسورد بتاع أي موقع ميبعتلكش الباسورد القديم وخلاص؟ ويخليك تعمل واحد جديد",
-    "channel": "غريب الشيخ || Ghareeb Elshaikh",
-    "excerpt": "",
-    "date": "2026-12-08T13:11:53Z",
-    "link": "https://www.youtube.com/watch?v=t7Mzbwsh4mU",
-    "thumbnail": "https://i.ytimg.com/vi/t7Mzbwsh4mU/mqdefault.jpg",
-    "platform": "YouTube"
-  },
-  {
-    "title": "اقتصاد السعودية.. ماذا لو طالت الحرب؟ | بودكاست مِنصاف",
-    "channel": "Mics مايكس",
-    "excerpt": "من يدفع فاتورة الحرب في السعودية؟ وهل تتحمل رؤية 2030 جزءًا من تكلفتها؟\nفي هذه الحلقة من بودكاست «مِنصاف»، يقرأ عبدالعزيز الخمعلي ميزانية السعودية لعا",
-    "date": "2026-12-08T13:10:22Z",
-    "link": "https://www.youtube.com/watch?v=7JrvjaHr9U0",
-    "thumbnail": "https://i.ytimg.com/vi/7JrvjaHr9U0/mqdefault.jpg",
     "platform": "YouTube"
   }
 ]
