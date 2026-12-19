@@ -1,5 +1,23 @@
 [
   {
+    "title": "Learn Reactjs #78 - Redirect To Profile After Login",
+    "channel": "Elzero Web School",
+    "excerpt": "Redirect To Profile After Login\n\nLessons & Assignments: https://elzero.org/courses/reactjs\n\nText Course: https://elzero.org/text-courses/reactjs",
+    "date": "2026-12-19T19:00:38Z",
+    "link": "https://www.youtube.com/watch?v=cBwQhhIUJV8",
+    "thumbnail": "https://i.ytimg.com/vi/cBwQhhIUJV8/mqdefault.jpg",
+    "platform": "YouTube"
+  },
+  {
+    "title": "خلّي شغلك يتكلم عنك #shorts",
+    "channel": "Shorts - Clips دروس أونلاين",
+    "excerpt": "خلّي شغلك يتكلم عنك\n\nالفيديو كامل: https://www.youtube.com/watch?v=bJMC8TsNdE0",
+    "date": "2026-12-19T17:02:41Z",
+    "link": "https://www.youtube.com/watch?v=zT9kxy87hjA",
+    "thumbnail": "https://i.ytimg.com/vi/zT9kxy87hjA/mqdefault.jpg",
+    "platform": "YouTube"
+  },
+  {
     "title": "Learn Reactjs #77 - Create Protected Route",
     "channel": "Elzero Web School",
     "excerpt": "Create Protected Route\n\nLessons & Assignments: https://elzero.org/courses/reactjs\n\nText Course: https://elzero.org/text-courses/reactjs",
@@ -429,24 +447,6 @@
     "date": "2026-12-13T13:26:58Z",
     "link": "https://www.youtube.com/watch?v=OjzIWP47vI0",
     "thumbnail": "https://i.ytimg.com/vi/OjzIWP47vI0/mqdefault.jpg",
-    "platform": "YouTube"
-  },
-  {
-    "title": "Learn Reactjs #63 - Handle Empty Users List",
-    "channel": "Elzero Web School",
-    "excerpt": "Handle Empty Users List\n\nLessons & Assignments: https://elzero.org/courses/reactjs\n\nText Course: https://elzero.org/text-courses/reactjs",
-    "date": "2026-12-13T13:23:44Z",
-    "link": "https://www.youtube.com/watch?v=_HOhJJyaj4E",
-    "thumbnail": "https://i.ytimg.com/vi/_HOhJJyaj4E/mqdefault.jpg",
-    "platform": "YouTube"
-  },
-  {
-    "title": "تحوّل الألم إلى دافع",
-    "channel": "Mics مايكس",
-    "excerpt": "تجربة مؤلمة كانت سببًا في إنجاز عظيم!\n\nقصة امرأة حوّلت ألمها إلى دافع للوصول إلى قمة لم تتوقعها يرويها لنا سعود العيدي\nفي أحدث حلقات بودكاست شمس",
-    "date": "2026-12-13T13:00:23Z",
-    "link": "https://www.youtube.com/watch?v=TZDlAnPGE2E",
-    "thumbnail": "https://i.ytimg.com/vi/TZDlAnPGE2E/mqdefault.jpg",
     "platform": "YouTube"
   }
 ]
