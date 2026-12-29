@@ -1,5 +1,32 @@
 [
   {
+    "title": "Learn Reactjs #90 - Show More Users",
+    "channel": "Elzero Web School",
+    "excerpt": "Show More Users\n\nLessons & Assignments: https://elzero.org/courses/reactjs\n\nText Course: https://elzero.org/text-courses/reactjs",
+    "date": "2026-12-28T19:30:18Z",
+    "link": "https://www.youtube.com/watch?v=_MmhErdeug4",
+    "thumbnail": "https://i.ytimg.com/vi/_MmhErdeug4/mqdefault.jpg",
+    "platform": "YouTube"
+  },
+  {
+    "title": "كيف غيرت التقنية عقولنا | التقاء",
+    "channel": "ثمانية",
+    "excerpt": "هل نعيش اليوم حالة من التعفّن الدماغي؟ هذا المفهوم صار يتكرر مؤخرًا لوصف تراجع التركيز وضعف التذكّر، لكن هل المشكلة في عقولنا، أم أن التقنية جعلتنا أغ",
+    "date": "2026-12-28T17:00:08Z",
+    "link": "https://www.youtube.com/watch?v=Lye2C-7P5dc",
+    "thumbnail": "https://i.ytimg.com/vi/Lye2C-7P5dc/mqdefault.jpg",
+    "platform": "YouTube"
+  },
+  {
+    "title": "Learn Reactjs #89 - Create Reusable Page Header",
+    "channel": "Elzero Web School",
+    "excerpt": "Create Reusable Page Header\n\nLessons & Assignments: https://elzero.org/courses/reactjs\n\nText Course: https://elzero.org/text-courses/reactjs",
+    "date": "2026-12-28T16:00:15Z",
+    "link": "https://www.youtube.com/watch?v=J8BFETV1Z34",
+    "thumbnail": "https://i.ytimg.com/vi/J8BFETV1Z34/mqdefault.jpg",
+    "platform": "YouTube"
+  },
+  {
     "title": "ما وراء كواليس الرقاة",
     "channel": "محمد غنايم",
     "excerpt": "الرقية الشرعية حق، والعين والسحر والمسّ حق. لكن بجانبها فُتح دكان: ماء «مقروء عليه» بمئات الريالات، وتشخيص بسبع علامات، و«أعرف من سحرك»، وضرب وخنق انت",
@@ -420,33 +447,6 @@
     "date": "2026-12-21T15:00:16Z",
     "link": "https://www.youtube.com/watch?v=Q0SSRtjD_ZU",
     "thumbnail": "https://i.ytimg.com/vi/Q0SSRtjD_ZU/mqdefault.jpg",
-    "platform": "YouTube"
-  },
-  {
-    "title": "Learn Reactjs #80 - Group Protected Routes",
-    "channel": "Elzero Web School",
-    "excerpt": "Group Protected Routes\n\nLessons & Assignments: https://elzero.org/courses/reactjs\n\nText Course: https://elzero.org/text-courses/reactjs",
-    "date": "2026-12-20T20:00:19Z",
-    "link": "https://www.youtube.com/watch?v=TBpQFaOZvoA",
-    "thumbnail": "https://i.ytimg.com/vi/TBpQFaOZvoA/mqdefault.jpg",
-    "platform": "YouTube"
-  },
-  {
-    "title": "Learn Reactjs #79 - Return To Requested Page After Login",
-    "channel": "Elzero Web School",
-    "excerpt": "Return To Requested Page After Login\n\nLessons & Assignments: https://elzero.org/courses/reactjs\n\nText Course: https://elzero.org/text-courses/reactjs",
-    "date": "2026-12-20T17:13:09Z",
-    "link": "https://www.youtube.com/watch?v=GKSvSjA-cNQ",
-    "thumbnail": "https://i.ytimg.com/vi/GKSvSjA-cNQ/mqdefault.jpg",
-    "platform": "YouTube"
-  },
-  {
-    "title": "فن التجاهل الذكي: كيف تتجاهل استفزاز الناس وما تخلي كلامهم يأثر عليك؟",
-    "channel": "WAKE UP",
-    "excerpt": "ما عليك سوى الانضمام إلى عضوية هذه القناة للاستفادة من المزايا:\nhttps://www.youtube.com/channel/UC19LSQvi6ca8luKEWL0pdKw/join",
-    "date": "2026-12-20T17:06:49Z",
-    "link": "https://www.youtube.com/watch?v=MNWl5ZSUmQg",
-    "thumbnail": "https://i.ytimg.com/vi/MNWl5ZSUmQg/mqdefault.jpg",
     "platform": "YouTube"
   }
 ]
